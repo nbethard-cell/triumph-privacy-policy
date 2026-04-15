@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Triumph Arcade Chrome Extensions</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fafafa;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 8px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+        h2 { font-size: 1.15rem; margin-top: 1.75rem; margin-bottom: 0.5rem; }
+        p, li { font-size: 0.95rem; margin-bottom: 0.5rem; }
+        ul { padding-left: 1.5rem; margin-bottom: 0.75rem; }
+        .updated { color: #666; font-size: 0.85rem; margin-bottom: 1.5rem; }
+        .extensions-list { columns: 2; column-gap: 1.5rem; }
+        .extensions-list li { break-inside: avoid; }
+        a { color: #2563eb; }
+        @media (max-width: 480px) {
+            .container { padding: 1.5rem 1rem; }
+            .extensions-list { columns: 1; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: April 15, 2026</p>
+
+    <p>This privacy policy applies to the following Chrome extensions published by Triumph Arcade:</p>
+    <ul class="extensions-list">
+        <li>Pulls by Triumph</li>
+        <li>Triumph Card Finder</li>
+        <li>Triumph Box Auditor</li>
+        <li>Triumph Inventory Auditor</li>
+        <li>Triumph Uploader (Basic)</li>
+        <li>Triumph ID Collector</li>
+    </ul>
+
+    <h2>Summary</h2>
+    <p>These extensions are internal tools built exclusively for Triumph Arcade team members. They do <strong>not</strong> collect, transmit, or sell any personal data to third parties.</p>
+
+    <h2>Data Collection and Use</h2>
+    <p><strong>What data is accessed:</strong></p>
+    <ul>
+        <li>Inventory data from the Triumph Arcade internal API (card names, certification IDs, box assignments, prices, and card images)</li>
+        <li>Firebase authentication tokens already stored in the user's browser session for the Triumph dashboard</li>
+    </ul>
+    <p><strong>How data is used:</strong></p>
+    <ul>
+        <li>All data is used solely to provide extension features — searching, auditing, uploading, and reporting on Triumph Arcade inventory</li>
+        <li>Data is processed locally in the user's browser or exchanged directly with Triumph Arcade's own backend API</li>
+        <li>Spreadsheet files loaded by the user (e.g., for the Uploader) are processed entirely in the browser and are never sent to any external service</li>
+        <li>No data is collected for advertising, analytics, or profiling purposes</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <ul>
+        <li>Extensions use <code>chrome.storage.local</code> to save session state (e.g., scanned boxes, search results, upload progress) on the user's device only</li>
+        <li>No data is stored on external servers beyond what the Triumph Arcade API itself retains as part of normal business operations</li>
+        <li>Users can clear all locally stored extension data at any time by removing the extension</li>
+    </ul>
+
+    <h2>Data Sharing</h2>
+    <p>These extensions do <strong>not</strong> share, sell, or transfer any data to third parties. All network communication occurs exclusively between the user's browser and Triumph Arcade's own backend services.</p>
+
+    <h2>Use of Chrome APIs</h2>
+    <p>Each extension's use of the Chrome Web Store API and user data complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use/" target="_blank" rel="noopener">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Specifically:</p>
+    <ul>
+        <li>Data obtained through Chrome APIs is used only to provide or improve the extension's stated functionality</li>
+        <li>Data is not transferred to third parties except as needed to provide the extension's functionality, to comply with applicable laws, or as part of a merger/acquisition with prior user notice</li>
+        <li>Data is not used for purposes unrelated to the extension's core functionality</li>
+        <li>Data is not used by or transferred to any party for determining creditworthiness or for lending purposes</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <p>Each extension requests only the minimum Chrome permissions necessary for its function:</p>
+    <ul>
+        <li><strong>storage</strong> — persist session state locally on the user's device</li>
+        <li><strong>activeTab / tabs</strong> — interact with the Triumph dashboard tab the user is viewing</li>
+        <li><strong>scripting</strong> — inject content scripts into Triumph dashboard pages to read authentication tokens and interact with the page</li>
+        <li><strong>downloads</strong> — save generated spreadsheet reports to the user's computer (Auditor extensions only)</li>
+        <li><strong>host_permissions</strong> — access Triumph Arcade dashboard and API domains only (no access to other websites)</li>
+    </ul>
+
+    <h2>Authentication</h2>
+    <p>Extensions authenticate using the user's existing Triumph dashboard session (Firebase ID token). No additional login credentials are collected, stored, or transmitted by the extensions.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>These extensions are internal business tools not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy as our extensions evolve. Changes will be reflected in the "Last updated" date at the top of this page.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy or our extensions, contact us at:<br>
+    <a href="mailto:nate@triumpharcade.com">nate@triumpharcade.com</a></p>
+    <p>Triumph Arcade<br>United States</p>
+</div>
+</body>
+</html>
